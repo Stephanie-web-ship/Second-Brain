@@ -16,13 +16,13 @@ A FastAPI backend for ingesting PDF documents, extracting text, and splitting co
 
 ```text
 second-brain/
-ÃÄÄ app.py
-ÃÄÄ requirements.txt
-ÃÄÄ .gitignore
-ÃÄÄ README.md
-ÀÄÄ backend/
-    ÃÄÄ uploads/
-    ÀÄÄ vector_db/
+â”œâ”€â”€ app.py
+â”œâ”€â”€ requirements.txt
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ README.md
+â””â”€â”€ backend/
+    â”œâ”€â”€ uploads/
+    â””â”€â”€ vector_db/
 ```
 
 ## Setup and Run
