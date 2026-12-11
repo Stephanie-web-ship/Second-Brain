@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+backend/uploads/*
+backend/vector_db/*
+uploads/*
+vector_db/*
